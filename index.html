@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Delights | Butwal & Tilottama</title>
+    <style>
+        :root {
+            --primary-pink: #ffafcc;
+            --dark-pink: #fb6f92;
+            --cream: #fffaf0;
+            --chocolate: #482307;
+            --text-gray: #4a4a4a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--cream);
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: white;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 5px solid var(--primary-pink);
+        }
+
+        .logo-area {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .cake-logo {
+            font-size: 50px;
+            background: var(--primary-pink);
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .slogan {
+            font-style: italic;
+            color: var(--dark-pink);
+            font-weight: bold;
+            margin-top: 5px;
+            font-size: 1.1rem;
+        }
+
+        .hero {
+            background-color: var(--primary-pink);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .card-info { padding: 20px; }
+        .card-info h3 { margin: 0; color: var(--chocolate); }
+
+        .contact-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            margin-top: 60px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.05);
+        }
+
+        @media (max-width: 850px) { .contact-section { grid-template-columns: 1fr; } }
+
+        .map-frame {
+            width: 100%;
+            height: 400px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 5px solid var(--primary-pink);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--dark-pink);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--chocolate);
+            color: white;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-area">
+        <div class="cake-logo">🎂</div>
+        <h1 style="margin:0; color: var(--chocolate); font-size: 2.5rem;">Sweet Delights</h1>
+        <p class="slogan">"Baked with Love, Delivered with Care"</p>
+    </div>
+</header>
+
+<div class="hero">
+    <h1>Handcrafted Cakes in Tilottama & Butwal</h1>
+    <p>Premium quality ingredients for your unforgettable moments.</p>
+</div>
+
+<div class="container">
+    <div class="grid">
+        <div class="card">
+            <img src="2128.png" alt="Chocolate Cake">
+            <div class="card-info"><h3>Chocolate Cake</h3></div>
+        </div>
+
+        <div class="card">
+            <img src="2130.jpg" alt="Red Velvet Cake">
+            <div class="card-info"><h3>Red Velvet Cake</h3></div>
+        </div>
+
+        <div class="card">
+            <img src="2131.jpg" alt="Cherry Cake">
+            <div class="card-info"><h3>Cherry Flavoured Cake</h3></div>
+        </div>
+
+        <div class="card">
+            <img src="2132.jpg" alt="Strawberry Cake">
+            <div class="card-info"><h3>Strawberry Cake</h3></div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&q=80&w=600" alt="Pineapple Cake">
+            <div class="card-info"><h3>Pineapple Cake</h3></div>
+        </div>
+    </div>
+
+    <div class="contact-section">
+        <div class="details">
+            <h2 style="color: var
